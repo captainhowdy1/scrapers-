@@ -1,0 +1,12 @@
+name: "Gaytor.Rent"
+version: 0.1.0
+driver: "javascript"
+
+# Match torrent detail pages like: https://gaytor.rent/torrent/12345/some-title
+sceneByURL:
+  - url:
+      - "https?://(www\\.)?gaytor\\.rent/torrent/\\d+.*"
+    action: "scrapeScene"
+
+# The script file that contains the implementation
+script: "gaytor_rent.js"
