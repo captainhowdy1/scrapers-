@@ -1,0 +1,11 @@
+packages:
+  - id: gaytor_rent
+    name: "Gaytor.Rent"
+    description: "Scraper for gaytor.rent torrents"
+    releases:
+      - version: "0.1.0"
+        files:
+          - path: "scrapers/gaytor_rent.yml"
+            url: "https://raw.githubusercontent.com/<you>/<repo>/main/scrapers/gaytor_rent.yml"
+          - path: "scrapers/gaytor_rent.js"
+            url: "https://raw.githubusercontent.com/<you>/<repo>/main/scrapers/gaytor_rent.js"
